@@ -245,6 +245,77 @@ nav.tabs{overflow-x:auto;flex-wrap:nowrap}nav.tabs a{white-space:nowrap;padding:
 @media(max-width:480px){.posters{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
+
+/* ============ ERA BACKGROUNDS — Prince (the artist), 1982→1987, one era per section in scroll order (Lucian, 2026-11-30) ============ */
+/* Backgrounds only: Nelly Cuts content, prices, photos, hours and booking are untouched and stay readable on top. */
+.era-tag{display:inline-flex;align-items:baseline;gap:11px;background:rgba(0,0,0,.5);border:1px solid var(--line);border-radius:2px;padding:7px 13px 8px;margin-bottom:16px;position:relative;z-index:2}
+.era-tag .yr{font-family:Oswald,sans-serif;font-weight:700;font-size:19px;line-height:1;letter-spacing:.04em}
+.era-tag .nm{font-family:Poppins,sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-soft)}
+.era-tag .nm b{color:var(--ink);font-weight:700}
+section.era82,section.era83,section.era84,section.era85,section.era86,section.era87,section.era87b{border-radius:6px;padding:30px 22px 38px;scroll-margin-top:14px}
+section.era83,section.era84,section.era85,section.era86{margin-top:30px}
+section.era82 .decklabel,section.era83 .decklabel,section.era84 .decklabel,section.era85 .decklabel,section.era86 .decklabel,section.era87 .decklabel{margin-top:4px}
+/* 1982 — "1999": neon night city, starfield, skyline silhouette, party-at-the-end-of-the-world glow */
+section.era82{border:1px solid rgba(168,85,247,.35);background:
+ radial-gradient(circle,rgba(255,255,255,.55) 1px,transparent 1.7px) 0 0/110px 110px,
+ radial-gradient(circle,rgba(216,180,254,.5) 1px,transparent 1.6px) 40px 30px/150px 150px,
+ radial-gradient(130% 65% at 50% 112%,rgba(168,85,247,.55),rgba(109,40,217,.14) 45%,transparent 70%),
+ repeating-linear-gradient(90deg,rgba(3,2,8,.94) 0 30px,rgba(3,2,8,0) 30px 44px) 0 100%/100% 74px no-repeat,
+ linear-gradient(180deg,#0D0718 0%,#08060F 55%,#0B0617 100%)}
+section.era82 .era-tag{border-color:rgba(168,85,247,.55)} section.era82 .yr{color:#C084FC}
+/* 1983 — the build-up: stage-light beams + spot pools, Revolution purple gathering */
+section.era83{border:1px solid rgba(147,51,234,.32);background:
+ linear-gradient(105deg,transparent 40%,rgba(168,85,247,.15) 50%,transparent 60%),
+ linear-gradient(75deg,transparent 42%,rgba(216,180,254,.11) 52%,transparent 62%),
+ radial-gradient(42% 30% at 18% 0%,rgba(192,132,252,.30),transparent 70%),
+ radial-gradient(42% 30% at 82% 0%,rgba(192,132,252,.24),transparent 70%),
+ radial-gradient(90% 40% at 50% 115%,rgba(124,58,237,.28),transparent 65%),
+ linear-gradient(180deg,#0A0614,#0D0919 60%,#070510)}
+section.era83 .era-tag{border-color:rgba(147,51,234,.5)} section.era83 .yr{color:#D8B4FE}
+/* 1984 — "Purple Rain": diagonal rain streaks over deep Revolution purple, romantic glow */
+section.era84{border:1px solid rgba(168,85,247,.4);background:
+ repeating-linear-gradient(100deg,rgba(216,180,254,.13) 0 1px,transparent 1px 9px),
+ repeating-linear-gradient(100deg,rgba(168,85,247,.10) 0 1px,transparent 1px 5px),
+ radial-gradient(90% 50% at 50% 0%,rgba(124,58,237,.38),transparent 65%),
+ radial-gradient(70% 40% at 50% 110%,rgba(88,28,135,.35),transparent 70%),
+ linear-gradient(180deg,#130A25,#0A0614 60%,#0E0821)}
+section.era84 .era-tag{border-color:rgba(168,85,247,.6)} section.era84 .yr{color:#E9D5FF}
+/* 1985 — "Around the World in a Day": psychedelic colour bloom + paisley dot field on deep plum (the visual break) */
+section.era85{border:1px solid rgba(244,114,182,.35);background:
+ radial-gradient(circle,rgba(255,255,255,.20) 2px,transparent 2.9px) 0 0/46px 46px,
+ radial-gradient(circle,rgba(255,255,255,.12) 1.4px,transparent 2.1px) 23px 23px/46px 46px,
+ radial-gradient(34% 26% at 10% 14%,rgba(244,63,94,.36),transparent 70%),
+ radial-gradient(30% 24% at 88% 10%,rgba(56,189,248,.32),transparent 70%),
+ radial-gradient(36% 28% at 80% 86%,rgba(250,204,21,.24),transparent 70%),
+ radial-gradient(30% 24% at 14% 88%,rgba(74,222,128,.26),transparent 70%),
+ linear-gradient(160deg,#170B28,#0E0A1C 55%,#130A21)}
+section.era85 .era-tag{border-color:rgba(244,114,182,.55)} section.era85 .yr{color:#FDA4AF}
+/* 1986 — "Parade": monochrome elegance — pinstripes, sheen, checker whisper, Parisian black & white */
+section.era86{border:1px solid rgba(244,242,247,.30);background:
+ repeating-conic-gradient(rgba(255,255,255,.045) 0% 25%,transparent 0% 50%) 0 0/28px 28px,
+ repeating-linear-gradient(90deg,rgba(255,255,255,.07) 0 1px,transparent 1px 14px),
+ linear-gradient(115deg,rgba(255,255,255,.11),transparent 42%),
+ radial-gradient(80% 40% at 50% 110%,rgba(255,255,255,.07),transparent 70%),
+ linear-gradient(180deg,#0D0D0F,#08080A 60%,#0C0C0E)}
+section.era86 .era-tag{border-color:rgba(244,242,247,.5)} section.era86 .yr{color:#F4F2F7}
+/* 1987 — "Sign o' the Times": peach stage glow on black, warm dotted field — work flows into book */
+section.era87{border:1px solid rgba(245,169,127,.38);border-bottom:none;border-radius:6px 6px 0 0;margin-top:30px;background:
+ radial-gradient(circle,rgba(255,214,190,.20) 1.6px,transparent 2.3px) 0 0/54px 54px,
+ radial-gradient(85% 55% at 50% 112%,rgba(245,169,127,.44),rgba(245,169,127,.10) 45%,transparent 72%),
+ radial-gradient(50% 34% at 84% 6%,rgba(245,169,127,.17),transparent 70%),
+ linear-gradient(180deg,#0E0A09,#0A0808 55%,#130C09)}
+section.era87b{border:1px solid rgba(245,169,127,.38);border-top:none;border-radius:0 0 6px 6px;margin-top:0;padding-top:4px;background:
+ radial-gradient(circle,rgba(255,214,190,.16) 1.6px,transparent 2.3px) 0 0/54px 54px,
+ radial-gradient(85% 60% at 50% -10%,rgba(245,169,127,.30),rgba(245,169,127,.08) 45%,transparent 72%),
+ linear-gradient(180deg,#130C09,#0C0908 60%,#0E0A09)}
+section.era87b .mirrorwrap{margin-top:22px}
+section.era87 .era-tag{border-color:rgba(245,169,127,.55)} section.era87 .yr{color:#FDBA9B}
+@media(max-width:880px){
+ section.era82,section.era83,section.era84,section.era85,section.era86,section.era87,section.era87b{padding:20px 12px 28px}
+ .era-tag .yr{font-size:16px}.era-tag .nm{font-size:9px;letter-spacing:.16em}
+ section.era82{padding-top:22px}
+}
+
 /* ============ MOBILE PORT v2 — same composition as PC, fitted ============ */
 @media(max-width:880px){
   body{padding-bottom:78px}
@@ -357,8 +428,9 @@ nav.tabs{overflow-x:auto;flex-wrap:nowrap}nav.tabs a{white-space:nowrap;padding:
 
 <main id="top">
 <!-- HERO — entering his room -->
-<section class="hero">
+<section class="hero era82">
 <div class="hero-main">
+<div class="era-tag"><span class="yr">1982</span><span class="nm">The <b>“1999”</b> Era · Minneapolis Funk</span></div>
 <div class="ring" aria-hidden="true"></div>
 <img class="mark" src="data:image/webp;base64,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" alt="Nelly Cuts — white scissors N over purple Cuts"/>
 <h1 class="neonname"><span class="nelly">NELLY</span> <span class="kuts"><span class="kl k1">C</span><span class="kl k2">U</span><span class="kl k3">T</span><span class="kl k4">S</span></span></h1>
@@ -380,7 +452,8 @@ nav.tabs{overflow-x:auto;flex-wrap:nowrap}nav.tabs a{white-space:nowrap;padding:
 
 <!-- 01 EXECUTE — SERVICES, shelf rows in the mirror room -->
 <div class="ticker" aria-hidden="true"><div class="track"><span>Burst Fade <b>✦</b> Low Taper <b>✦</b> Temp Fade <b>✦</b> Back Taper <b>✦</b> Lineup <b>✦</b> Beard Trim <b>✦</b> Enhancements <b>✦</b> Towson ↔ Kensington <b>✦</b> </span><span>Burst Fade <b>✦</b> Low Taper <b>✦</b> Temp Fade <b>✦</b> Back Taper <b>✦</b> Lineup <b>✦</b> Beard Trim <b>✦</b> Enhancements <b>✦</b> Towson ↔ Kensington <b>✦</b> </span><span>Burst Fade <b>✦</b> Low Taper <b>✦</b> Temp Fade <b>✦</b> Back Taper <b>✦</b> Lineup <b>✦</b> Beard Trim <b>✦</b> Enhancements <b>✦</b> Towson ↔ Kensington <b>✦</b> </span><span>Burst Fade <b>✦</b> Low Taper <b>✦</b> Temp Fade <b>✦</b> Back Taper <b>✦</b> Lineup <b>✦</b> Beard Trim <b>✦</b> Enhancements <b>✦</b> Towson ↔ Kensington <b>✦</b> </span></div></div>
-<section id="services">
+<section id="services" class="era83">
+<div class="era-tag"><span class="yr">1983</span><span class="nm">The Build-Up · <b>1999 Tour</b> / Purple Rain Sessions</span></div>
 <div class="decklabel"><span>01 / The Mirror Room</span><i></i><span>Execute</span></div>
 <h2 class="decktitle">Pick your cut. Book it. Done.</h2>
 <p class="lede">Every service Prince runs on Square — <strong>exact prices and times from his booking page</strong>. Tap Book and Square locks your slot.</p>
@@ -414,7 +487,8 @@ nav.tabs{overflow-x:auto;flex-wrap:nowrap}nav.tabs a{white-space:nowrap;padding:
 </section>
 
 <!-- 02 THE CHART — evidence -->
-<section id="chart">
+<section id="chart" class="era84">
+<div class="era-tag"><span class="yr">1984</span><span class="nm">The <b>“Purple Rain”</b> Era · The Peak</span></div>
 <div class="decklabel"><span>02 / The Chart</span><i></i><span>The Proof</span></div>
 <h2 class="decktitle">Pick your cut off the wall</h2>
 <p class="lede">One of every style Prince has posted — <strong>real clients in his chair, from his own Instagram</strong>. The tag is what that cut books for on Square today. Tap a photo to see the post.</p>
@@ -488,7 +562,8 @@ nav.tabs{overflow-x:auto;flex-wrap:nowrap}nav.tabs a{white-space:nowrap;padding:
 
 
 <!-- THE WORD — his real Instagram comments, verbatim -->
-<section class="wrap" id="word">
+<section class="wrap era85" id="word">
+<div class="era-tag"><span class="yr">1985</span><span class="nm">The <b>“Around the World in a Day”</b> Era · Paisley Psychedelia</span></div>
 <div class="s-head"><span class="s-tag">The receipts</span><h2>THE WORD</h2><p class="sub">Not ads. Not written for this site. These are Prince&rsquo;s actual Instagram comments, word for word &mdash; tap any quote to see it live on the post.</p></div>
 <div class="quotes">
 <a class="quote big" href="https://www.instagram.com/p/DPd_ld7gIXk/c/18046085138344157/" target="_blank" rel="noopener"><p>&ldquo;Ppl not hip, nicest barber in da game🙌🏽&rdquo;</p><footer>— Iman Mbi<span>Instagram comment · see it live ↗</span></footer></a>
@@ -502,7 +577,8 @@ nav.tabs{overflow-x:auto;flex-wrap:nowrap}nav.tabs a{white-space:nowrap;padding:
 </div>
 </section>
 <!-- 03 HUSTLE — HOURS + LOCATION -->
-<section id="hours">
+<section id="hours" class="era86">
+<div class="era-tag"><span class="yr">1986</span><span class="nm">The <b>“Parade”</b> Era · Black &amp; White Elegance</span></div>
 <div class="decklabel"><span>03 / The Week</span><i></i><span>Hustle</span></div>
 <h2 class="decktitle">When the chair is open</h2>
 <p class="lede">Booking hours from his Square booking page — <strong>today is highlighted</strong>. Monday and Wednesday run split shifts.</p>
@@ -534,7 +610,8 @@ nav.tabs{overflow-x:auto;flex-wrap:nowrap}nav.tabs a{white-space:nowrap;padding:
 
 
 <!-- 03 GRIND — THE WORK -->
-<section id="work">
+<section id="work" class="era87">
+<div class="era-tag"><span class="yr">1987</span><span class="nm">The <b>“Sign o’ the Times”</b> Era · Peach &amp; Black</span></div>
 <div class="decklabel"><span>04 / The Work</span><i></i><span>Grind</span></div>
 <h2 class="decktitle">Built from a room. Cuts anywhere.</h2>
 <p class="lede">Prince turned a room into a barbershop himself — neon sign, round mirror, ring light, shelves of tools. <strong>“Took me a minute…”</strong> is what he captioned the build. The work since then, in his own words:</p>
@@ -572,7 +649,7 @@ nav.tabs{overflow-x:auto;flex-wrap:nowrap}nav.tabs a{white-space:nowrap;padding:
 </section>
 
 <!-- BOOK — the mirror -->
-<section id="book">
+<section id="book" class="era87b">
 <div class="mirrorwrap"><div class="mirror">
 <span class="mh">The Mirror Says</span>
 <h2>Book Today</h2>
